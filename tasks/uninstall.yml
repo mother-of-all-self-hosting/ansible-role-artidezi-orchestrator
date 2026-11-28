@@ -46,6 +46,7 @@
           {{ artidezi_orchestrator_container_network }}
       register: artidezi_orchestrator_network_deletion_result
       changed_when: artidezi_orchestrator_container_network in artidezi_orchestrator_network_deletion_result.stdout
+      failed_when: artidezi_orchestrator_network_deletion_result.rc != 0 and 'not found' not in artidezi_orchestrator_network_deletion_result.stderr
 
 - name: Ensure ArtiDezi orchestrator files don't exist
   ansible.builtin.file:
