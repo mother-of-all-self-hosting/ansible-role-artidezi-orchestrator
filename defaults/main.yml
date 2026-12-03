@@ -26,7 +26,7 @@ artidezi_orchestrator_bin_path: "{{ artidezi_orchestrator_base_path }}/bin"
 artidezi_orchestrator_container_data_path: /var/lib/artidezi
 
 # renovate: datasource=docker depName=ghcr.io/devture/artidezi versioning=loose
-artidezi_orchestrator_version: v2026.12.03.0
+artidezi_orchestrator_version: v2026.12.03.1
 
 artidezi_orchestrator_uid: ""
 artidezi_orchestrator_gid: ""
