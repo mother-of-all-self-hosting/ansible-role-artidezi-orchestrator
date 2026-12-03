@@ -235,9 +235,9 @@
         or artidezi_orchestrator_secrets_result is changed
         or artidezi_orchestrator_secrets_removal_result is changed
         or artidezi_orchestrator_labels_result is changed
-        or artidezi_orchestrator_systemd_service_result is changed
         or artidezi_orchestrator_container_image_pull_result_ansible_module.changed | default(false)
         or artidezi_orchestrator_container_image_pull_result_command.changed | default(false)
         or artidezi_orchestrator_network_creation_result_ansible_module.changed | default(false)
         or artidezi_orchestrator_network_creation_result_command.changed | default(false)
+        or artidezi_orchestrator_systemd_service_result is changed
       }}
